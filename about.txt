@@ -1,5 +1,6 @@
-My name is KshyNshh
-I am learning how to use Git for version control
-and GitHub for hosting and sharing my projects.
+KshyNshh
 
-This One is for the extra points lol!
+I am learning how to use Git for version control and GitHub for hosting
+and sharing my projects. I am developing essential processes for tracking
+changes, collaborating through repositories, and completing tasks that
+align with my goals.
